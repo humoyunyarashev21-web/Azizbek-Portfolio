@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Axmad Oltin Jo'ja — Kirish va Ro'yxatdan o'tish</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="auth-page">
+    <!-- Orqaga qaytish tugmasi -->
+    <a href="index.html" class="back-home">← Asosiy sahifaga qaytish</a>
+
+    <div class="auth-container">
+      <div class="auth-logo">
+        <img src="Axmad Logo.jpeg" alt="Axmad Jo'ja">
+        <h2>Axmad Oltin Jo'ja</h2>
+      </div>
+
+      <input type="radio" name="auth-switch" id="tab-login" checked>
+      <input type="radio" name="auth-switch" id="tab-register">
+
+      <div class="switch-buttons">
+        <label for="tab-login" class="switch-label login-label">Kirish</label>
+        <label for="tab-register" class="switch-label register-label">Ro'yxatdan o'tish</label>
+      </div>
+
+      <form action="index.html#profil-holati" class="form-box login-form">
+        <p class="form-subtitle">Hisobingizga kirish uchun ma'lumotlaringizni kiriting</p>
+
+        <div class="input-group">
+          <label>Telefon raqam</label>
+          <input type="tel" placeholder="+998 90 123 45 67" required>
+        </div>
+
+        <div class="input-group">
+          <label>Parol</label>
+          <input type="password" placeholder="Parolingizni kiriting" required>
+        </div>
+
+        <button type="submit" class="submit-btn">Kirish</button>
+      </form>
+
+      <form action="index.html#profil-holati" class="form-box register-form">
+        <p class="form-subtitle">Yangi hisob yaratish uchun ma'lumotlarni to'ldiring</p>
+
+        <div class="input-group">
+          <label>Ismingiz</label>
+          <input type="text" placeholder="Masalan: Azizbek" required>
+        </div>
+
+        <div class="input-group">
+          <label>Telefon raqam</label>
+          <input type="tel" placeholder="+998 90 123 45 67" required>
+        </div>
+
+        <div class="input-group">
+          <label>Parol</label>
+          <input type="password" placeholder="Yangi parol o'ylab toping" required>
+        </div>
+
+        <button type="submit" class="submit-btn">Ro'yxatdan o'tish</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

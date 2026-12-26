@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #e8ede8;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+  max-width: 100%;
+}
+
+.card {
+  position: relative;
+  width: 64px;
+  height: 340px;
+  border-radius: 32px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #0b0b0e;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  transition: width 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.6);
+  transition: background 0.6s;
+}
+
+.badge {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #2a2540;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: left 0.6s, transform 0.6s;
+}
+
+.info {
+  position: absolute;
+  left: 72px;
+  bottom: 18px;
+  z-index: 2;
+  color: #fff;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: opacity 0.4s, transform 0.5s;
+}
+
+.info h3 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.info p {
+  font-size: 13px;
+  color: #e0e0e0;
+  margin-top: 4px;
+}
+
+.card:hover,
+.cards:not(:hover) .card:first-child {
+  width: 540px;
+}
+
+.card:hover::before,
+.cards:not(:hover) .card:first-child::before {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.card:hover .badge,
+.cards:not(:hover) .card:first-child .badge {
+  left: 18px;
+  transform: none;
+}
+
+.card:hover .info,
+.cards:not(:hover) .card:first-child .info {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.25s;
+}
+
+@media (max-width: 700px) {
+  .cards {
+    flex-direction: column;
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .card {
+    width: 100%;
+    height: 64px;
+    transition: height 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+  }
+
+  .card:hover,
+  .cards:not(:hover) .card:first-child {
+    width: 100%;
+    height: 260px;
+  }
+
+  .badge {
+    left: 18px;
+    transform: none;
+    bottom: 13px;
+  }
+
+  .info {
+    white-space: normal;
+    right: 16px;
+    bottom: 14px;
+  }
+}

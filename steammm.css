@@ -1,0 +1,762 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Motiva Sans", Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1b2838; 
+    color: #dcdedf;
+}
+
+.steam1 {
+    background-color: #171a21;
+    height: 104px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 0 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Logo */
+.steam.logo.img img {
+    display: block;
+    cursor: pointer;
+}
+
+
+.a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.a a {
+    text-decoration: none;
+    color: #dcdedf;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.a a:hover {
+    color: #ffffff;
+}
+
+.a a:first-child {
+    color: #1a9fff;
+    border-bottom: 3px solid #1a9fff;
+    padding-bottom: 2px;
+}
+
+.install {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    margin-right: 180px;
+}
+
+.install img {
+    height: 24px;
+    width: auto;
+    cursor: pointer;
+    border-radius: 2px;
+    object-fit: contain;
+}
+
+
+.login {
+    position: absolute;
+    top: 30px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.login p:first-child {
+    color: #b8b6b4;
+    font-weight: 500;
+}
+
+.login img {
+    width: 34px;
+    height: 34px;
+    border-radius: 2px;
+    border: 1px solid #57cbde;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.login p:last-child {
+    color: #a4d007;
+    font-weight: bold;
+}
+
+.borser {
+    max-width: 1050px;
+    height: 44px;
+    margin: 25px auto 0 auto; /* Tepa header dan biroz pastda, o'rtada */
+    padding: 0 12px;
+    background: linear-gradient(90deg, rgba(62, 103, 150, 0.92) 11%, rgba(58, 120, 177, 0.8) 50%, rgba(15, 33, 110, 0.95) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-radius: 2px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
+}
+
+.katalogiya {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.katalogiya a {
+    text-decoration: none;
+    color: #e5e5e5;
+    font-size: 13px;
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    transition: color 0.2s ease;
+    white-space: nowrap;
+}
+
+.katalogiya a:hover {
+    color: #ffffff;
+}
+
+.borser img {
+    height: 28px;
+    width: auto;
+    border-radius: 2px;
+    cursor: pointer;
+    object-fit: contain;
+    display: block;
+}
+
+.borser img[alt="Qidiruv OYIN"] {
+    margin-left: auto;
+}
+.banner{
+    display: block;
+    width: 100%;
+    max-width: 1050px;
+    height: auto;   
+    margin: 15px auto 40px auto; 
+    border-radius: 3px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+.Oyin{
+    display: block;
+    width: 100%;
+    max-width: 1050px;
+    height: auto;   
+    margin: 15px auto 40px auto; 
+    border-radius: 3px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.\33 ta {
+    max-width: 1050px;
+    margin: 40px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.\33 ta h1 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+
+.\33 ta div {
+    background-color: #1a9fff;
+    padding: 7px 14px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.\33 ta div:hover {
+    background-color: #36abff;
+}
+
+.\33 ta h2 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #ffffff;
+    margin: 0;
+}
+
+.aksiya {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+    border-radius: 3px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+.reaksiya {
+    display: flex;
+    flex-wrap: wrap;                /* Rasmni keyingi qatorga tushirish uchun */
+    justify-content: space-between; /* Chap va o'ng chetga surish uchun */
+    align-items: center;            /* Ikkalasini bir chiziqda tekislash uchun */
+    width: 1200px;                  /* Rasm kengligi qancha bo'lsa shuni yozing */
+    margin: 0 auto;
+}
+
+
+.reaksiya > h1 {
+    color: white;
+    font-size: 22px;
+    margin: 0 0 15px 0;
+}
+
+.offer {
+    margin: 0 0 15px 0;
+}
+
+.offer h1 {
+    background-color: #d8dee4;
+    color: #1b2838;
+    font-size: 13px;
+    padding: 5px 12px;
+    border-radius: 2px;
+    margin: 0;
+}
+
+.reaksiya > img {
+    width: 100%; 
+    display: block;
+}
+
+.game {
+    max-width: 940px;
+    margin: 40px auto;
+    padding: 0 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popu {
+    width: 100%;
+    display: flex;
+    gap: 24px;
+    margin-bottom: 12px;
+}
+
+.popu a {
+    color: #c6d4df;
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 8px;
+    transition: color 0.2s;
+}
+
+.popu a:hover {
+    color: #ffffff;
+}
+
+.popu a:nth-child(2) {
+    color: #ffffff;
+    font-weight: bold;
+    border-bottom: 3px solid #66c0f4;
+}
+
+.game > img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+    border-radius: 2px;
+}
+
+.piti {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.piti p {
+    color: #8f98a0;
+    font-size: 12px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.piti p:first-child::before {
+    content: "✓";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    background-color: #66c0f4;
+    color: #1b2838;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 2px;
+}
+
+.piti p:last-child::before {
+    content: "";
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    background-color: #d8dee4;
+    border-radius: 2px;
+}
+
+.moree {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #101822;
+    padding: 4px 6px 4px 10px;
+    border-radius: 2px;
+}
+
+.moree h2 {
+    font-size: 12px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.moree h2:first-child {
+    color: #8f98a0;
+}
+
+.moree h2:last-child {
+    background-color: #d8dee4;
+    color: #1b2838;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.moree h2:last-child:hover {
+    background-color: #ffffff;
+}
+.buye {
+    max-width: 940px;
+    margin: 30px auto;
+    padding: 0 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+}
+
+.buy {
+    margin-bottom: 14px;
+}
+
+.buy h1 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    letter-spacing: 0.3px;
+}
+
+.buy p {
+    color: #8f98a0;
+    font-size: 13px;
+    margin: 0;
+}
+
+.buye > img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+}
+
+.buye::after {
+    content: "";
+    display: block;
+    width: 16px;
+    height: 9px;
+    background-color: #ffffff;
+    border-radius: 2px;
+    margin: 12px auto 0 auto;
+    box-shadow: 22px 0 0 rgba(255, 255, 255, 0.25),
+                44px 0 0 rgba(255, 255, 255, 0.25);
+    transform: translateX(-22px);
+}
+.december {
+    max-width: 940px;
+    margin: 40px auto;
+    padding: 20px 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, rgba(23, 56, 84, 0.75) 0%, rgba(16, 36, 56, 0.85) 100%);
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.november {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.november h1 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.november h1:first-child {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.dec {
+    color: #c6d4df;
+    font-weight: 400;
+}
+
+.november h1:last-child {
+    margin-left: auto;
+    background-color: #d8dee4;
+    color: #1b2838;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.november h1:last-child:hover {
+    background-color: #ffffff;
+}
+
+.december > img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.under {
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 0 10px;
+}
+
+.under1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.under1 > h1:first-child {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-right: auto; 
+}
+
+.under1 > h1:nth-child(2) {
+    font-size: 12px;
+    font-weight: 400;
+    color: #c6d4df;
+}
+
+.underk {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.underk h1 {
+    background-color: #d2d6da;
+    color: #171a21;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.underk h1:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.under img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.tugash {
+    background-color: #171a21; 
+    width: 100%;
+    padding: 45px 20px 60px 20px;
+    margin-top: 60px;
+    border-top: 1px solid #2a475e;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.tugash1 {
+    max-width: 310px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.tugash1 img[src="Steam Logo.png"] {
+    height: 30px;
+    width: auto;
+    opacity: 0.8;
+}
+
+.tugash1 img[src="valve.jpeg"] {
+    height: 24px;
+    width: auto;
+    border-radius: 2px;
+    opacity: 0.85;
+}
+
+.tugash1 p {
+    width: 100%;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #8f98a0;
+    margin: 4px 0 8px 0;
+}
+
+.tugash1 img[src="youtube.png"],
+.tugash1 img[src="kapalak.png"],
+.tugash1 img[src="faceboook.png"],
+.tugash1 img[src="x.png"] {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.tugash1 img[src="youtube.png"]:hover,
+.tugash1 img[src="kapalak.png"]:hover,
+.tugash1 img[src="faceboook.png"]:hover,
+.tugash1 img[src="x.png"]:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+.steam0,
+.steam2,
+.steam3,
+.steam4 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 140px;
+}
+
+.steam0 h1,
+.steam2 h1,
+.steam3 h1,
+.steam4 h1 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+}
+
+.steam0 a,
+.steam2 a,
+.steam3 a,
+.steam4 a {
+    text-decoration: none;
+    color: #8f98a0;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.steam0 a:hover,
+.steam2 a:hover,
+.steam3 a:hover,
+.steam4 a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 1024px) {
+    .steam1 {
+        height: auto;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    .install {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .login {
+        position: static;
+        padding: 10px 20px;
+        background-color: #171a21;
+        justify-content: flex-end;
+        border-top: 1px solid #2a475e;
+    }
+
+    .borser {
+        height: auto;
+        padding: 12px;
+        flex-wrap: wrap;
+        margin: 15px 10px 0 10px;
+    }
+
+    .katalogiya {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .borser img[alt="Qidiruv OYIN"] {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 650px) {
+    .steam1 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .a {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .a a {
+        font-size: 14px;
+    }
+
+    .install {
+        justify-content: center;
+    }
+
+    .login {
+        justify-content: center;
+    }
+
+    .borser {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .katalogiya {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .katalogiya a {
+        font-size: 12px;
+    }
+
+    .borser img {
+        width: 100%;
+        height: auto;
+        max-height: 36px;
+        object-fit: contain;
+    }
+
+    .banner,
+    .Oyin {
+        margin: 15px auto;
+        border-radius: 0;
+    }
+
+    .\33 ta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin: 25px auto;
+    }
+
+    .\33 ta div {
+        width: 100%;
+        text-align: center;
+    }
+
+    .under1 {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .under1 > h1:first-child {
+        width: 100%;
+        margin-bottom: 4px;
+    }
+
+    .underk {
+        flex-wrap: wrap;
+    }
+
+    .tugash {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        padding: 30px 20px;
+    }
+
+    .tugash1 {
+        max-width: 100%;
+    }
+
+    .steam0,
+    .steam2,
+    .steam3,
+    .steam4 {
+        width: 100%;
+        border-top: 1px solid #2a475e;
+        padding-top: 15px;
+    }
+}
+
+
+
+

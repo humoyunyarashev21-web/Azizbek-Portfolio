@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #0e0e14;
+  color: #ffffff;
+}
+
+/* Butun ekran va orqa fon rasmi */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background: linear-gradient(rgba(14, 14, 20, 0.85), rgba(14, 14, 20, 0.94)),
+              url('Axmad Oltin Joja IMG/osh.webp') center/cover no-repeat;
+}
+
+/* Asosiy sahifaga qaytish tugmasi */
+.back-home {
+  position: absolute;
+  top: 25px;
+  left: 30px;
+  text-decoration: none;
+  color: #e5b84b;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.back-home:hover {
+  opacity: 0.8;
+}
+
+/* Markaziy oyna (Glassmorphism) */
+.auth-container {
+  width: 100%;
+  max-width: 430px;
+  background: rgba(25, 25, 35, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(217, 159, 43, 0.3);
+  border-radius: 24px;
+  padding: 40px 34px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Logotip qismi */
+.auth-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.auth-logo img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #d99f2b;
+  margin-bottom: 12px;
+}
+
+.auth-logo h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+/* Radio tugmalarni yashirish */
+input[name="auth-switch"] {
+  display: none;
+}
+
+/* Kirish / Ro'yxatdan o'tish tugmalari paneli */
+.switch-buttons {
+  display: flex;
+  background-color: #111119;
+  border-radius: 14px;
+  padding: 5px;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.switch-label {
+  flex: 1;
+  text-align: center;
+  padding: 11px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #9b9ba6;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Tanlangan tabning rangi */
+#tab-login:checked ~ .switch-buttons .login-label,
+#tab-register:checked ~ .switch-buttons .register-label {
+  background-color: #d99f2b;
+  color: #121218;
+}
+
+/* Formalarni yashirish va ko'rsatish (JavaScriptsiz) */
+.form-box {
+  display: none;
+}
+
+#tab-login:checked ~ .login-form {
+  display: block;
+}
+
+#tab-register:checked ~ .register-form {
+  display: block;
+}
+
+.form-subtitle {
+  font-size: 13px;
+  color: #9b9ba6;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+/* Input maydonlari */
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #c7c7d1;
+  margin-bottom: 7px;
+}
+
+.input-group input {
+  width: 100%;
+  background-color: #111119;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 13px 16px;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #d99f2b;
+}
+
+/* Asosiy oltin tugma */
+.submit-btn {
+  width: 100%;
+  background-color: #d99f2b;
+  color: #121218;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #eab23e;
+  transform: translateY(-2px);
+}
+
+/* Telefon ekranlariga moslashish */
+@media (max-width: 480px) {
+  .back-home {
+    position: static;
+    margin-bottom: 20px;
+  }
+
+  .auth-container {
+    padding: 32px 22px;
+  }
+}

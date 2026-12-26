@@ -1,0 +1,532 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.bosh {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.box1 {
+    display: flex;
+    align-items: center;
+}
+
+.box2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.box2 a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.box2 a:hover {
+    color: #009879;
+}
+
+.box3{
+    background-color: #009879;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.box3 button:hover {
+    background-color: #007d64;
+}
+
+.box4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.box4 img {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+.malibu{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.raskrochka{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.compacy{
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    gap: 20px;
+}
+.sports{
+    background-color: #009879;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    gap: 20px;
+}
+.vans{
+    background-color: #009879;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    gap: 20px;
+}
+.bir{
+    display: flex;
+    gap: 30px;
+}
+
+.mm{
+    width: 280px;
+    height: auto;     
+    display: block;
+     margin: 0 auto 28px auto;
+}
+
+.savdo, .savdo2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto 30px auto;
+  margin-top: 60px;
+}
+
+.car1 {
+  background-color: #272727; 
+  width: 300px;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.car1:hover {
+  transform: translateY(-6px); 
+}
+
+.mm {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+
+.car1 h1 {
+  font-size: 22px;
+  margin: 0 0 12px 0;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.car1 p {
+  font-size: 14px;
+  color: #b3b3b3;
+  margin: 4px 0;
+}
+
+.car1 h2 {
+  font-size: 18px;
+  color: #4ade80; 
+  margin: 16px 0 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #3a3a3a;
+}
+.btn0 button {
+    background-color: #009879;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    gap: 20px;
+}
+
+.btn0{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.imgm{
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+
+}
+.wq{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.homiy{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-direction: column;
+    margin-top: 30px;
+}
+.luka{
+    text-align: center;
+    gap: 5px;
+    margin-top: 30px;
+    margin: 10px;
+}
+.malumot{
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 15px;
+    text-align: center;
+    margin-left: 110px;
+}
+.pul{
+    background-color: #272727;
+    color: white;
+    width: 590px;
+    height: 216px;
+    border-radius: 10px;
+
+}
+.balontuzatamiz {
+    background-color: #1C1C1C;
+    color: white;
+    border-radius: 20px;
+    margin: 50px auto;
+    padding: 40px;
+    max-width: 1100px;
+}
+
+.balonhaqidamalumot {
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.balonhaqidamalumot h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.balonhaqidamalumot p {
+    color: #B0B0B0;
+    line-height: 1.5;
+}
+
+.box123 {
+    display: flex;
+    gap: 20px;
+}
+
+.box01, .box02, .box03 {
+    background-color: #272727;
+    border-radius: 16px;
+    padding: 25px;
+    flex: 1; 
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+}
+
+.box01 h5, .box02 h5, .box03 h5 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.oxirgi {
+    background-color: #1c1c1c;
+    color: #ffffff;
+    padding: 60px 80px;
+    font-family: 'Montserrat', sans-serif; 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.oxirgi > img {
+    margin-bottom: 15px;
+    display: block;
+}
+
+.oxirgi > p {
+    color: #b3b3b3;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 260px;
+    margin: 0;
+}
+
+.sahifaa {
+    display: flex;
+    gap: 70px; 
+    flex-wrap: wrap;
+}
+
+.sahifaa h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.sahifaa p {
+    font-size: 14px;
+    color: #cccccc;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sahifaa p:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.axmad {
+    width: 100%;
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 1px solid #333333;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.pul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.axmad h4 {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0;
+    color: #e0e0e0;
+}
+
+
+.joja h1,
+.aoja h1,
+.social h1 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.joja p,
+.aoja p {
+    font-size: 14px;
+    color: #cccccc;
+    margin: 10px 0;
+}
+@media (max-width:600px){
+    .bosh{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .maluba111{
+        width: 500px;
+        height: auto;
+    }
+    .raskrochka h1,
+    .raskrochka p,
+    .raskrochka{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .bir{
+        flex-direction: column;
+        align-items: center;
+    }
+    .wq{
+        width: 100%;
+        height: auto;
+    }
+    .homiy{
+        flex-direction: column;
+        align-items: center;
+    }
+    .homiyimg{
+        width: 100%;
+        height: auto;
+    }
+    .luka {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .luka h1 {
+        font-size: 26px;
+    }
+
+    .malumot {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .pul {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+        width: 100% !important; 
+        height: auto !important; 
+        padding: 25px 20px;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    .pul h2 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .pul p {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+
+    .luka br,
+    .pul br {
+        display: none;
+    }
+
+  
+    .pul img {
+        width: 50px;
+        height: auto;
+    }
+      .balontuzatamiz {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100% !important;
+        height: auto !important;
+        padding: 30px 20px 0 20px; 
+        gap: 25px;
+        box-sizing: border-box;
+    }
+
+    .chap-qism {
+        width: 100% !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .balonhaqidamalumot h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .balonhaqidamalumot p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .box123 {
+        display: flex;
+        flex-direction: column;
+        width: 100% !important;
+        gap: 15px;
+    }
+
+    .box01,
+    .box02,
+    .box03 {
+        width: 100% !important;
+        height: auto !important;
+        padding: 20px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .ong-qism {
+        width: 100% !important;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        position: relative;
+        margin-top: 10px;
+    }
+
+    .ong-qism img {
+        width: 85%;
+        max-width: 280px;
+        height: auto;
+    }
+
+    .yashil-doira {
+        width: 220px !important;
+        height: 220px !important;
+    }
+}
