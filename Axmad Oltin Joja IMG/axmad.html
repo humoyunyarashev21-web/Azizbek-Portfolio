@@ -4,9 +4,147 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Axmad Öltin Jöja</title>
-    <link rel="stylesheet" href="sytle.css">
+    <link rel="stylesheet" href="axmad.css">
 </head>
 <body>
+  <div id="orderModal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Buyurtma berish</h2>
+        <span class="close-btn" onclick="closeOrderModal()">&times;</span>
+      </div>
+
+      <div class="modal-body">
+        <div class="menu-selection">
+          <label for="foodSelect">Taomni tanlang:</label>
+          <div class="add-row">
+            <select id="foodSelect">
+              <option value="Axmad Oltin Jo'ja (Butun)|65000">Axmad Oltin Jo'ja (Butun) — 65 000 so'm</option>
+              <option value="Osh (Plov)|35000">Osh (Plov) — 35 000 so'm</option>
+              <option value="Shashlik (Qiyma)|18000">Shashlik (Qiyma) — 18 000 so'm</option>
+              <option value="Lag'mon|30000">Lag'mon — 30 000 so'm</option>
+              <option value="Somsa (Go'shtli)|10000">Somsa (Go'shtli) — 10 000 so'm</option>
+              <option value="Manti (1 dona)|7000">Manti (1 dona) — 7 000 so'm</option>
+              <option value="Sho'rva|25000">Sho'rva — 25 000 so'm</option>
+              <option value="Dimlama|32000">Dimlama — 32 000 so'm</option>
+              <option value="Mastava|24000">Mastava — 24 000 so'm</option>
+            </select>
+            <input type="number" id="foodQty" value="1" min="1" max="50">
+            <button type="button" class="add-item-btn" onclick="addToCart()">+ Qo'shish</button>
+          </div>
+        </div>
+
+        <div class="cart-section">
+          <h3>Sizning savatchangiz:</h3>
+          <ul id="cartList" class="cart-list">
+            <li class="empty-msg">Hozircha taom tanlanmagan</li>
+          </ul>
+          <div class="total-price">
+            Jami summa: <span id="totalAmount">0</span> so'm
+          </div>
+        </div>
+
+        <form id="orderForm" onsubmit="submitOrder(event)">
+          <input type="text" id="customerName" placeholder="Ismingiz" required>
+          <input type="tel" id="customerPhone" placeholder="Telefon raqamingiz (+998...)" required>
+          <input type="text" id="customerAddress" placeholder="Yetkazib berish manzili" required>
+          <button type="submit" class="confirm-order-btn">Buyurtmani tasdiqlash</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let cart = [];
+
+    function openOrderModal() {
+      document.getElementById('orderModal').style.display = 'flex';
+    }
+
+    function closeOrderModal() {
+      document.getElementById('orderModal').style.display = 'none';
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('orderModal');
+      if (event.target === modal) {
+        closeOrderModal();
+      }
+    }
+
+    function addToCart() {
+      const select = document.getElementById('foodSelect');
+      const qtyInput = document.getElementById('foodQty');
+      const [name, priceStr] = select.value.split('|');
+      const price = parseInt(priceStr);
+      const qty = parseInt(qtyInput.value);
+
+      if (qty < 1) return;
+
+      const existingIndex = cart.findIndex(item => item.name === name);
+      if (existingIndex > -1) {
+        cart[existingIndex].qty += qty;
+      } else {
+        cart.push({ name, price, qty });
+      }
+
+      qtyInput.value = 1;
+      renderCart();
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      renderCart();
+    }
+
+    function renderCart() {
+      const cartList = document.getElementById('cartList');
+      const totalAmount = document.getElementById('totalAmount');
+      cartList.innerHTML = '';
+
+      if (cart.length === 0) {
+        cartList.innerHTML = '<li class="empty-msg">Hozircha taom tanlanmagan</li>';
+        totalAmount.innerText = '0';
+        return;
+      }
+
+      let total = 0;
+
+      cart.forEach((item, index) => {
+        const itemTotal = item.price * item.qty;
+        total += itemTotal;
+
+        const li = document.createElement('li');
+        li.innerHTML = `
+          <span>${item.name} (${item.qty}x)</span>
+          <span>
+            ${itemTotal.toLocaleString('ru-RU')} so'm
+            <span class="remove-item" onclick="removeFromCart(${index})">&times;</span>
+          </span>
+        `;
+        cartList.appendChild(li);
+      });
+
+      totalAmount.innerText = total.toLocaleString('ru-RU');
+    }
+
+    function submitOrder(event) {
+      event.preventDefault();
+      if (cart.length === 0) {
+        alert("Iltimos, avval kamida bitta taom tanlang!");
+        return;
+      }
+
+      const name = document.getElementById('customerName').value;
+      alert(`Rahmat, ${name}! Buyurtmangiz qabul qilindi. Tez orada operatorimiz bog'lanadi.`);
+      
+      cart = [];
+      renderCart();
+      document.getElementById('orderForm').reset();
+      closeOrderModal();
+    }
+  </script>
+  
 
   <input type="checkbox" id="theme-toggle" class="theme-checkbox">
 
@@ -40,7 +178,7 @@
         <div class="login">
             <a href="login.html">Kiriş</a>
         </div>
-        <a href="#" class="btn-buyurtma">Buyurtma beriş</a>
+        <button class="buyurtma-btn" onclick="openOrderModal()">Buyurtma beriş</button>
       </div>
     </section>
 
